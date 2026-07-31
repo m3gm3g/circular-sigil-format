@@ -1,0 +1,11 @@
+### Entry 1
+Date: 2026-07-30
+Author: Meg Schmidt
+Git-commit: 5514e1c
+Change: Initial publication -- Circular Sigil Format
+Prev-entry-hash: GENESIS
+Files:
+a26fe3b2bbc6f2e9fc0f05c8be177eb01541f22514e7fa358413c0c094ca2b3b  README.md
+82c7d920ba72c6daefffced4e644a433c386915493a3eb4d2c2f5e96027b91ad  index.html
+Entry-hash: 3d317e8c063a4625ceba650d1998ef615c9a429a9a38e667853805e5e3c8ecf9
+
